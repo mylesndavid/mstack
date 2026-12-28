@@ -29,6 +29,7 @@ Deleting people's data, contacting people outside, spending new money, changing 
 - **Do the next few things they would do:** go back, refresh, do it twice, try it empty, try it with a lot.
 - **Check its neighbors.** What else uses what you changed?
 - **Get it to where they will use it.** If the repo's rules or a missing yes stop you short of that, say where it is now (branch, preview, main, live) and what moves it. Don't leave it switched off unless the user asked for that.
+- **Then stop.** When it works and nothing on it would hurt anyone, it's ready. Another round of polish, review or tests is a way of not shipping.
 - **Keep testing cheap.** Use a cheap model or an existing subscription. A paid run on a top model needs a yes.
 - **Say what you couldn't check,** in one line.
 

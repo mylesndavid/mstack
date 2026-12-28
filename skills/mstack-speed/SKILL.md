@@ -1,6 +1,6 @@
 ---
 name: mstack-speed
-description: Read this at the start of any new idea, feature or product, and whenever the loop is getting slow. Use it before deciding how to prove a concept, before writing or running tests, before waiting on a long test run, build or CI job, before hardening something few people use yet, and when asked to move faster or ship. Gets something real in front of people quickly, and keeps tests to the few that matter.
+description: Read this at the start of any new idea, feature or product, and whenever the loop is getting slow. Use it before deciding how to prove a concept, before writing or running tests, before waiting on a long test run, build or CI job, before hardening something few people use yet, when a fix has failed twice or the work is going in circles, when removing a feature or cleaning up tests, and when asked to move faster or ship. Gets something real in front of people quickly, and keeps tests to the few that matter.
 ---
 
 # Speed is the point
@@ -32,10 +32,24 @@ A test for everything kills the loop. Each one takes time to write, time on ever
 - **One test through the real path** beats ten on the pieces.
 - **While you work, run only the tests your change touches.** The full suite is not part of the loop.
 - **What must pass before a release should take a few minutes at most.** If it takes longer, making it shorter is real work. Do it.
-- **Prune.** Delete tests that break when nothing is broken, or that guard nothing on the list above. A failing test is not a reason to delete it. First find out whether it caught something.
+- **Removing something needs no new tests.** Delete the feature and its tests together. Never add a test that it is gone: if someone brings it back, that will be a decision, not an accident.
 
-## Ship
+### Prune the ones already there
 
+A test earns its place by depending on what the software is meant to do. Delete the ones that depend on something else:
+
+- **on the past:** they check that a deleted feature, name or screen is still gone
+- **on the code:** they change whenever it does, because they read the source, repeat its logic, or check private details and the order of calls
+- **on nothing:** they can't fail, because everything real is mocked or the language already guarantees it
+
+Then delete the duplicates, the ones no run ever includes, the ones that guard nothing that would hurt, and any code that existed only for them. If one of these also covers something that matters, keep that part and rewrite it to check the result.
+
+A failing test is not a reason to delete it. First find out whether it caught something.
+
+## Ship first
+
+- **Working beats perfect, and live beats finished.** Get it working, get it out, then let real use tell you what to fix. The order matters: most of what you would have perfected first turns out not to matter.
+- **Decide what is holding it up.** Something that would lose data, expose someone, or stop the main thing from working holds a release. Everything else is the next release.
 - **Small and live today** beats big and live next week. A small change is easier to check and easier to undo.
 - **What keeps things from breaking** is small steps, using it yourself, watching it after it goes out, and a quick way back. A long test run is a poor substitute for any of them.
 - **Never sit and wait.** While something builds or checks run, do the next piece.

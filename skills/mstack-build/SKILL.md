@@ -1,17 +1,19 @@
 ---
 name: mstack-build
-description: Read this first, before planning, investigating a fix for, or writing any code, in any repo. It applies to every feature, bug fix, performance problem, refactor and cleanup, including ones that look small and ones where only a plan is wanted, and again to the diff before a PR. Keeps the focus on the software as a whole, so the work doesn't shrink to the one example in the message or pick up special cases, leftover code and things with no reason to exist.
+description: Read this first, before planning, investigating a fix for, or writing any code, in any repo. It applies to every feature, bug fix, performance problem, refactor and cleanup, including ones that look small and ones where only a plan is wanted, and again to the diff before a PR. Keeps the focus on the software as a whole, so the work doesn't shrink to the one example in the message or pick up special cases, leftover code and things with no reason to exist, and keeps the goal in view when the work starts going in circles.
 ---
 
 # Build the software, not the message
 
 People report problems by example: one screenshot, one name, one broken run. The example is evidence about the software. It is rarely the whole request. The usual failure is an agent that fixes that example, adds a special case for it, and leaves the software slightly worse than before.
 
+Your job is to ship something that works for people. Engineering is how you get there; it is never the point. Nobody is waiting for the code, the tests or the cleanup. They are waiting to use the thing.
+
 Speed comes first. The sooner someone sees the real thing, the sooner everyone knows whether it's right, so choose the path that gets there soonest and improve it from there. Everything below is meant to make the work smaller, not longer.
 
 The other M Stack skills cover the moments inside the work. Open each one when you reach it:
 
-- starting something new, or about to write or run tests: `mstack-speed`
+- starting something new, stuck, or about to write or run tests: `mstack-speed`
 - deciding how something should work: `mstack-precedent`
 - about to add a limit, approval, check, setting or "never" rule: `mstack-guardrails`
 - anything a person sees: `mstack-ui`
@@ -29,9 +31,21 @@ Settle these yourself in a few minutes, from the code and the product. They are 
 
 Think wide, build small. A bug with one cause in one place is still a one-line fix. Seeing the whole system is what lets you add less to it.
 
+## Stay on the goal
+
+Agents get lost inside the work. One step fails, fixing it becomes the job, and an hour later there is a clever answer to a problem nobody has. Keep the sentence from question 1 in front of you.
+
+- **Get the whole thing working first,** from one end to the other, however plain. Then improve what using it shows you. One polished piece of something that doesn't run yet is worth nothing.
+- **Know what being stuck looks like:** a fix for your last fix, a third try at the same idea, more time on the tooling than on the thing, a diff that grows while nothing new works, review rounds that find smaller and smaller problems.
+- **When you see it, step back instead of trying harder.** Say the goal again and ask what the shortest way there is from here. It is usually a different approach, throwing out the part you are fighting, or shipping without it. The hours already spent are not a reason to carry on.
+- **Change the approach, not the goal.** Getting unstuck never means handing back less than was asked without saying so.
+- **Leave the nitpicks.** If nobody using it would notice and nothing would be hurt, it isn't worth holding anything up for. Finding something wrong is easy and doesn't make it matter.
+
 ## While you build
 
 - **Replacing means removing.** The old code, flag, route and copy go in the same change. No "temporary" path, no writing to both, no compatibility for users who don't exist. The next agent reads whatever is left as how things are done.
+- **What you remove takes its tests with it.** Never write a test that something is gone, even when asked to make sure it stays gone. Removing every trace of it is what does that.
+- **Tests are the exception, not the routine.** Add one only for something that would really hurt if it broke: money, data, access, messages going out. `mstack-speed` has the rest.
 - **One source of truth.** When two places hold the same fact, delete one instead of keeping them in sync.
 - **Slow is broken.** On anything that runs on load or on every request, count the queries and calls and time it. When it is slow, find out why. Don't cut what the feature does to make the number better.
 - **Leave deliberate decisions alone.** If a comment, commit or doc shows that something odd was chosen, keep it, and mention it if it is in your way. Don't restyle or improve approved work as you pass.
