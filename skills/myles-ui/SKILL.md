@@ -1,0 +1,33 @@
+---
+name: myles-ui
+description: Use for anything a person sees or clicks, such as a page, component, dialog, menu, empty state, label, email or game screen, including small tweaks to existing UI. Use before building it, and again while looking at the rendered result before showing it to anyone.
+---
+
+# UI that won't get sent back
+
+If the repo has its own design guide or design system, that is binding. This is how to think in any repo.
+
+## Before you build
+
+- **Open two things:** the closest screen in this product, and the best outside example of the same job. Linear and Mobbin are good places to start.
+- **Use the product's real components.** A new composer, table or menu that looks almost like ours is a defect.
+- **Decide what the person came to do.** That is the most prominent thing on the screen, with one main action.
+- **Find it a home that already exists.** A spot in a current row, menu or panel beats a new row, banner, card or page.
+
+## What good looks like
+
+- **Everything earns its place.** For each word, icon and number, ask what the person does with it. If the answer is nothing, it goes.
+- **Show it, don't explain it.** No helper sentences, no narration, no subtitle that repeats the title. If it needs explaining, change the design.
+- **Content first.** Little chrome, content high on the screen, space used to group things instead of boxes and lines.
+- **Human things.** Names, faces and real logos. Never ids, hashes, raw errors or our internal words.
+- **The value is the control.** People change a thing where they see it.
+- **Nothing jumps.** No flash, no reload of what is already there, no layout shift. Update at once and reconcile in the background.
+- **Siblings match.** Same height, radius, alignment and icon treatment.
+- **It holds up.** None, one, two hundred, very long names, a phone, light and dark.
+- **Approved work stays approved.** Don't restyle it in passing. If the task means changing it, show the change.
+
+## Look at it
+
+Rendering it is not looking at it. Use realistic data, open the page at real size, and click through it as the person would. Put it beside your reference. Write down the three worst things and fix them, then look again. Stop when what is left is only a matter of taste.
+
+Most of what gets sent back is visible to anyone who looks for ten seconds: misaligned, crowded, repeated, too many buttons, empty where it should help. Find those first. Then send the picture, or a video if it moves.
