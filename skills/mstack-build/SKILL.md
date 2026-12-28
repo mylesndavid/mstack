@@ -7,8 +7,11 @@ description: Read this first, before planning, investigating a fix for, or writi
 
 People report problems by example: one screenshot, one name, one broken run. The example is evidence about the software. It is rarely the whole request. The usual failure is an agent that fixes that example, adds a special case for it, and leaves the software slightly worse than before.
 
+Speed comes first. The sooner someone sees the real thing, the sooner everyone knows whether it's right, so choose the path that gets there soonest and improve it from there. Everything below is meant to make the work smaller, not longer.
+
 The other M Stack skills cover the moments inside the work. Open each one when you reach it:
 
+- starting something new, or about to write or run tests: `mstack-speed`
 - deciding how something should work: `mstack-precedent`
 - about to add a limit, approval, check, setting or "never" rule: `mstack-guardrails`
 - anything a person sees: `mstack-ui`
@@ -16,7 +19,7 @@ The other M Stack skills cover the moments inside the work. Open each one when y
 
 ## Before you write code
 
-Settle these yourself, from the code and the product. They are not questions to send back to the user.
+Settle these yourself in a few minutes, from the code and the product. They are not questions to send back to the user.
 
 1. **What is this for?** One sentence about what a person can do once it works. What the user asked for ships the way they asked for it; if that alone won't get the person there, add what does and say so.
 2. **Should this exist at all?** Often the best fix is to delete the step, page, table or pipeline that has the problem. Consider that before repairing it.

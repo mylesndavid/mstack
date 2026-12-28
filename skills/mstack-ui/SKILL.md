@@ -9,6 +9,7 @@ If the repo has its own design guide or design system, that is binding. This is 
 
 ## Before you build
 
+- **Get a picture up early.** While the direction is open, show a sketch or a rough working screen within the first round, then polish the one that wins.
 - **Open two things:** the closest screen in this product, and the best outside example of the same job. Linear and Mobbin are good places to start.
 - **Use the product's real components.** A new composer, table or menu that looks almost like ours is a defect.
 - **Decide what the person came to do.** That is the most prominent thing on the screen, with one main action.

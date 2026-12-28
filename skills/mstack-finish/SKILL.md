@@ -25,7 +25,7 @@ Deleting people's data, contacting people outside, spending new money, changing 
 
 ## Before you say it's done
 
-- **Use it the way the person will.** Open the real page, send the real message, run the real command, with realistic data. Passing tests are a start.
+- **Use it the way the person will.** Open the real page, send the real message, run the real command, with realistic data. This tells you more than a passing test run. For tests, run the ones your change touches, and add one only for something that would really hurt if it broke.
 - **Do the next few things they would do:** go back, refresh, do it twice, try it empty, try it with a lot.
 - **Check its neighbors.** What else uses what you changed?
 - **Get it to where they will use it.** If the repo's rules or a missing yes stop you short of that, say where it is now (branch, preview, main, live) and what moves it. Don't leave it switched off unless the user asked for that.
