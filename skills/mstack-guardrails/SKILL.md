@@ -1,5 +1,5 @@
 ---
-name: myles-guardrails
+name: mstack-guardrails
 description: Use before adding anything that can stop, limit, warn, ask or refuse, such as an approval, permission, confirmation, allowlist, cap, quota, required field, setup step, off-by-default flag, or a "never do X" line in a prompt. Also use when reviewing a diff for these, when a person or agent is being blocked by our own software, and when asked to find and remove friction, guardrails or made-up security.
 ---
 

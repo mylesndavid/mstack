@@ -1,5 +1,5 @@
 ---
-name: myles-build
+name: mstack-build
 description: Read this first, before planning, investigating a fix for, or writing any code, in any repo. It applies to every feature, bug fix, performance problem, refactor and cleanup, including ones that look small and ones where only a plan is wanted, and again to the diff before a PR. Keeps the focus on the software as a whole, so the work doesn't shrink to the one example in the message or pick up special cases, leftover code and things with no reason to exist.
 ---
 
@@ -7,12 +7,12 @@ description: Read this first, before planning, investigating a fix for, or writi
 
 People report problems by example: one screenshot, one name, one broken run. The example is evidence about the software. It is rarely the whole request. The usual failure is an agent that fixes that example, adds a special case for it, and leaves the software slightly worse than before.
 
-The other skills in this set cover the moments inside the work. Open each one when you reach it:
+The other M Stack skills cover the moments inside the work. Open each one when you reach it:
 
-- deciding how something should work: `myles-precedent`
-- about to add a limit, approval, check, setting or "never" rule: `myles-guardrails`
-- anything a person sees: `myles-ui`
-- about to ask, stop or report: `myles-finish`
+- deciding how something should work: `mstack-precedent`
+- about to add a limit, approval, check, setting or "never" rule: `mstack-guardrails`
+- anything a person sees: `mstack-ui`
+- about to ask, stop or report: `mstack-finish`
 
 ## Before you write code
 

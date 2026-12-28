@@ -1,5 +1,5 @@
 ---
-name: myles-precedent
+name: mstack-precedent
 description: Use when deciding how something should work, before designing it yourself. Covers features, user flows, data models, access and permissions, APIs, settings, algorithms, architecture and naming. Also use when the user asks for best practice, names a product to copy, or asks why something was made up. Finds the established answer and copies it instead of deriving one from first principles.
 ---
 

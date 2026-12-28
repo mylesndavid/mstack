@@ -1,5 +1,5 @@
 ---
-name: myles-finish
+name: mstack-finish
 description: Use whenever work is about to stop. That means before asking a question or waiting for a go-ahead, before saying something is done, fixed, blocked or impossible, and before writing a status update or final reply. Covers what to decide alone, what really needs a yes, how to prove it works, and how to report it briefly.
 ---
 

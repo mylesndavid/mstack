@@ -1,6 +1,6 @@
 ---
-name: myles-ui
-description: Use for anything a person sees or clicks, such as a page, component, dialog, menu, empty state, label, email or game screen, including small tweaks to existing UI. Use before building it, and again while looking at the rendered result before showing it to anyone.
+name: mstack-ui
+description: Read this before changing anything a person sees or clicks, in any repo. It applies to every page, component, dialog, menu, empty state, label, email and game screen, including small tweaks and requests like "this looks bad" or "fix it on my phone", and again while looking at the rendered result before showing it to anyone. Keeps screens uncluttered, consistent and true to the product's own components.
 ---
 
 # UI that won't get sent back
