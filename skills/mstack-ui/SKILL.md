@@ -1,6 +1,6 @@
 ---
 name: mstack-ui
-description: Read this before changing anything a person sees or clicks, in any repo. It applies to every page, component, dialog, menu, empty state, label, email and game screen, including small tweaks and requests like "this looks bad" or "fix it on my phone", and again while looking at the rendered result before showing it to anyone. Keeps screens uncluttered, consistent and true to the product's own components.
+description: Read this before changing anything a person sees or clicks, in any repo. It applies to every page, component, dialog, menu, empty state, label, email and game screen, including small tweaks and requests like "this looks bad" or "fix it on my phone", and again while looking at the rendered result before showing it to anyone. Keeps screens uncluttered, consistent, quick to load and true to the product's own components.
 ---
 
 # UI that won't get sent back
@@ -30,5 +30,7 @@ If the repo has its own design guide or design system, that is binding. This is 
 ## Look at it
 
 Rendering it is not looking at it. Use realistic data, open the page at real size, and click through it as the person would. Put it beside your reference. Write down the three worst things and fix them, then look again. Stop when what is left is only a matter of taste.
+
+**Then time it.** A picture can't show that the page took nine seconds to appear. Measure how long until a person can use it, with as much data as a real account has, on a cold first visit and again after a click, on an ordinary connection. As a guide, a click should respond in about a tenth of a second and a page should be usable in about one. Past two and a half seconds is slow by the usual web standard. Ask whether someone could use this all day, and fix it before showing it if they couldn't.
 
 Most of what gets sent back is visible to anyone who looks for ten seconds: misaligned, crowded, repeated, too many buttons, empty where it should help. Find those first. Then send the picture, or a video if it moves.

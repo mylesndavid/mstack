@@ -27,6 +27,7 @@ Deleting people's data, contacting people outside, spending new money, changing 
 
 - **Use it the way the person will.** Open the real page, send the real message, run the real command, with realistic data. This tells you more than a passing test run. For tests, run the ones your change touches, and add one only for something that would really hurt if it broke.
 - **Do the next few things they would do:** go back, refresh, do it twice, try it empty, try it with a lot.
+- **Time it with real amounts of data.** Working on test data says nothing about how long people will wait. Load the page and run the queries on production, or on as much data as production has, and check again on production once it's live.
 - **Check its neighbors.** What else uses what you changed?
 - **Get it to where they will use it.** If the repo's rules or a missing yes stop you short of that, say where it is now (branch, preview, main, live) and what moves it. Don't leave it switched off unless the user asked for that.
 - **Then stop.** When it works and nothing on it would hurt anyone, it's ready. Another round of polish, review or tests is a way of not shipping.
@@ -36,7 +37,7 @@ Deleting people's data, contacting people outside, spending new money, changing 
 ## The message
 
 - Start with the outcome. Then only what they need to know or decide, in a few short lines.
-- Show it: a picture, a video or a link for anything visible.
+- Show it: a picture, a video or a link for anything visible, and how long it takes to load and where you measured that.
 - Use plain words. Leave out hashes, ids, file lists and the story of how you got there.
 - End with the one thing you need from them, or with nothing.
 - "Where are we?" gets two or three sentences: what is done, what is left, what needs them.

@@ -47,7 +47,7 @@ Agents get lost inside the work. One step fails, fixing it becomes the job, and 
 - **What you remove takes its tests with it.** Never write a test that something is gone, even when asked to make sure it stays gone. Removing every trace of it is what does that.
 - **Tests are the exception, not the routine.** Add one only for something that would really hurt if it broke: money, data, access, messages going out. `mstack-speed` has the rest.
 - **One source of truth.** When two places hold the same fact, delete one instead of keeping them in sync.
-- **Slow is broken.** On anything that runs on load or on every request, count the queries and calls and time it. When it is slow, find out why. Don't cut what the feature does to make the number better.
+- **Slow is broken, and test data hides it.** A query over fifty rows is always fast. Time every new or changed query, and anything that runs on load or on every request, against as much data as production has: on production itself if you can read it safely, or on a local copy filled to that size. Think of the biggest account, not the average one. When it is slow, find out why. Don't cut what the feature does to make the number better.
 - **Leave deliberate decisions alone.** If a comment, commit or doc shows that something odd was chosen, keep it, and mention it if it is in your way. Don't restyle or improve approved work as you pass.
 
 ## Before the PR: read the diff as if you never saw the message
